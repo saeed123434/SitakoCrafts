@@ -1,48 +1,56 @@
-# SitakoCrafts
+<div dir="rtl">
 
-> Custom timed crafting, category browser, and in-game recipe editor for Paper 1.20.1.
+# SitakoCrafts 🇮🇷
 
-**Version:** `1.0.0` · **Platform:** `Paper 1.20+` · **Java:** `17+` · **Source Files:** `25 main / 1 test`
+> سیستم کرفتینگ سفارشی زمان‌دار با دسته‌بندی منویی و ادیتور دستور ساخت درون‌گیم برای Paper 1.20.1
+
+**نسخه:** `1.0.0` · **پلتفرم:** `Paper 1.20+` · **جاوا:** `17+` · **فایل‌های سورس:** `25 اصلی / 1 تست`
 
 ---
 
-## How It Works
+## نحوه کارکرد پلاگین
 
-Replaces static crafting tables with a categorized GUI crafting workstation (`/crafts`) supporting custom items, timed crafting queues, and visual progress tracking. Admins can create, edit, and organize recipes directly in-game via `/admincraft` without hand-editing raw NBT.
+جایگزینی مدرن برای کرفتینگ با منوی دسته‌بندی‌شده (`/crafts`)، پشتیبانی از آیتم‌های کاستوم، صف ساخت زمان‌دار و تحویل آیتم آماده. ادمین‌ها می‌توانند بدون ویرایش دستی فایل‌ها، از طریق `/admincraft` دستور ساخت‌های جدید بسازند و ویرایش کنند.
 
-## Key Features
+## ویژگی‌های کلیدی
 
-- Categorized custom crafting GUI with timed crafting jobs and claim queue.
-- In-game `/admincraft` visual recipe builder supporting custom items and metadata.
-- Configurable categories, permissions, and craft cooldowns.
+- منوی کرفتینگ دسته‌بندی‌شده با تایمر ساخت و صف تحویل.
+- ابزار ادمین `/admincraft` برای ساخت و ویرایش بصری رسپی‌ها داخل بازی.
+- پشتیبانی کامل از متادیتا، آیتم‌های اختصاصی و پرمیشن هر رسپی.
 
-## Commands
+## دستورات (Commands)
 
-| Command | Usage | Description |
+| دستور | نحوه استفاده | توضیح |
 | :--- | :--- | :--- |
 | `/crafts` | `/craft [queue]` | Open the SitakoCrafts custom crafting category menu. |
 | `/admincraft` | `/admincraft [reload|help|open]` | Manage SitakoCrafts categories and custom recipes. |
 
-## Permissions
+## دسترسی‌ها (Permissions)
 
-| Permission Node | Default | Description |
+| نود دسترسی | پیش‌فرض | توضیح |
 | :--- | :---: | :--- |
 | `sitakocrafts.use` | `true` | Allows players to open the custom crafting menu and craft items. |
 | `sitakocrafts.admin` | `op` | Allows full administration of custom categories and recipes. |
 
-## Configuration & Integrations
+## تنظیمات و پیش‌نیازها
 
-- `config.yml` sections: `prefix`, `settings`, `messages`
+- بخش‌های `config.yml`: `prefix`، `settings`، `messages`
 
-## Build & Installation
+## بیلد و نصب (Build & Install)
+
+</div>
 
 ```bash
 mvn clean package
 ```
 
-1. Copy the compiled JAR from `target/` into your server's `plugins/` folder.
-2. Restart the server to generate default configuration files.
+<div dir="rtl">
+
+1. فایل `.jar` ساخته‌شده را از پوشه `target/` به پوشه `plugins/` سرور خود منتقل کنید.
+2. سرور را ری‌استارت کنید تا فایل‌های تنظیمات پیش‌فرض ساخته شوند.
 
 ---
 
-*Part of the **TakoMC / Sitako** custom Minecraft plugin suite.*
+ساخته‌شده با ❤️ توسط **saeed1234** 🇮🇷 — توسعه‌دهنده پلاگین‌های اختصاصی ماینکرفت (**TakoMC / Sitako**)
+
+</div>
