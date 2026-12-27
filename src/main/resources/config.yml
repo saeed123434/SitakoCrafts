@@ -1,0 +1,19 @@
+# ==============================================================================
+# SitakoCrafts - Custom Timed Crafting & Category System
+# Paper 1.20.1 / Java 17
+# ==============================================================================
+
+prefix: "<dark_gray>[<gradient:#00FF5A:#FFD700><bold>SitakoCrafts</bold></gradient>]</dark_gray> "
+
+settings:
+  # Interval in ticks between queue GUI live refreshes (20 ticks = 1 second)
+  queue-update-interval-ticks: 20
+  # Session timeout in seconds for admin chat inputs (category name, recipe duration)
+  chat-input-timeout-seconds: 60
+
+messages:
+  no-permission: "<red>You do not have permission to execute this command.</red>"
+  inventory-full: "<red><bold>Your inventory is full!</bold> Please make space to claim this item.</red>"
+  missing-materials: "<red><bold>You do not have the required materials!</bold></red>"
+  craft-started: "<green><bold>Crafting started!</bold> Time: <white>{time}</white></green>"
+  craft-claimed: "<green><bold>Successfully claimed your crafted item!</bold></green>"

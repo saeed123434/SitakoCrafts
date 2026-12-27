@@ -1,0 +1,26 @@
+name: SitakoCrafts
+version: 1.0.0
+main: com.sitakocrafts.SitakoCraftsPlugin
+api-version: '1.20'
+author: Sitako
+description: Custom Timed Crafting & Category System for Paper 1.20.1
+
+commands:
+  crafts:
+    description: Open the SitakoCrafts custom crafting category menu.
+    permission: sitakocrafts.use
+    usage: /craft [queue]
+    aliases: [craft, scraft, customcraft, ccraft]
+  admincraft:
+    description: Manage SitakoCrafts categories and custom recipes.
+    permission: sitakocrafts.admin
+    usage: /admincraft [reload|help|open]
+    aliases: [acraft, customcraftadmin, sitakocraftsadmin]
+
+permissions:
+  sitakocrafts.use:
+    description: Allows players to open the custom crafting menu and craft items.
+    default: true
+  sitakocrafts.admin:
+    description: Allows full administration of custom categories and recipes.
+    default: op
